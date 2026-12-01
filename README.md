@@ -27,15 +27,15 @@ I'm **Prajeesh KC**, a developer focused on the intersection of **application se
 My work spans hands-on security tooling, AI agent workflows, local-first research applications and practical automation. I value reproducibility, clear evidence, controlled execution and honest reporting over impressive-looking but unverified claims.
 
 ```text
-┌──[prajeesh@github]─────────────────────────────────────────┐
-│                                                            │
-│  ROLE       Security-focused Developer & Automation       │
-│  FOCUS      AppSec · AI Agents · Linux · Developer Tools   │
-│  BUILD      Python · JavaScript · Web · CLI · MCP          │
-│  WORKFLOW   Research → Build → Test → Validate → Improve  │
-│  PRINCIPLE  Evidence first. Human control always.          │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
+┌──[prajeesh@github]────────────────────────────────────────┐
+│                                                                   │
+│  ROLE       Security-focused Developer & Automation               │
+│  FOCUS      AppSec · AI Agents · Linux · Developer Tools          │
+│  BUILD      Python · JavaScript · Web · CLI · MCP                 │
+│  WORKFLOW   Research → Build → Test → Validate → Improve       │
+│  PRINCIPLE  Evidence first. Human control always.                 │
+│                                                                   │
+└─────────────────────────────────────────────────────────┘
 ```
 
 ## 02 / FEATURED BUILDS
